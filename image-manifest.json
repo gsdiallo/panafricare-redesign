@@ -1,0 +1,74 @@
+{
+ "hero": {
+  "src": "hero.webp",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 203632
+ },
+ "hero-900": {
+  "src": "hero-900.webp",
+  "width": 900,
+  "height": 600,
+  "bytes": 91390
+ },
+ "health": {
+  "src": "health.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 93576
+ },
+ "nutrition": {
+  "src": "nutrition.webp",
+  "width": 1200,
+  "height": 718,
+  "bytes": 362926
+ },
+ "agriculture": {
+  "src": "agriculture.webp",
+  "width": 1200,
+  "height": 797,
+  "bytes": 134064
+ },
+ "wash": {
+  "src": "wash.webp",
+  "width": 1200,
+  "height": 676,
+  "bytes": 135122
+ },
+ "women": {
+  "src": "women.webp",
+  "width": 1200,
+  "height": 855,
+  "bytes": 161182
+ },
+ "youth": {
+  "src": "youth.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 95290
+ },
+ "kids": {
+  "src": "kids.webp",
+  "width": 1400,
+  "height": 934,
+  "bytes": 82074
+ },
+ "cooking": {
+  "src": "cooking.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 105594
+ },
+ "swing": {
+  "src": "swing.webp",
+  "width": 1200,
+  "height": 800,
+  "bytes": 86524
+ },
+ "hero-portrait": {
+  "src": "hero-portrait.webp",
+  "width": 900,
+  "height": 1125,
+  "bytes": 130922
+ }
+}
