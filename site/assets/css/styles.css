@@ -1189,6 +1189,15 @@ html.pref-reduce.motion [data-reveal]{opacity:1!important;transform:none!importa
   .contact-tile{padding:1.15rem 1.05rem}
 }
 
+/* Nav : garder les libellés sur une ligne ; menu compact sous 1300 px. */
+.primary-nav{flex-wrap:nowrap}
+.primary-nav a,.header-donate{white-space:nowrap}
+@media (max-width:1300px){
+  .primary-nav{display:none}
+  .nav-toggle{display:inline-flex}
+  .header-actions{margin-left:auto}
+}
+
 @media print{
   .utility,.site-header,.site-footer,.skip-link,.anchor-bar,dialog,.hero__badge,.hero__actions,.story__link,.cta-band,.no-print{display:none!important}
   body{background:#fff;color:#000}

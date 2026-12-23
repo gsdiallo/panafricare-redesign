@@ -46,7 +46,7 @@ Depuis la racine du workspace : `node panafricare-redesign/serve.cjs 4173`. Le s
 | `site/pays.html` | Où nous agissons | sept portraits complets : Sénégal, Burkina Faso, Tchad, Nigeria, Kenya, Angola, Zimbabwe ; repères datés et sourcés. |
 | `site/contact.html` | Contact | bon canal selon le sujet, coordonnées du siège, note de signalement, lien vers les principes de sauvegarde. |
 
-Navigation : `Notre approche` · `Programmes` · `Où nous agissons` · `Impact & transparence` · `Ressources` · `Qui sommes-nous` ; `Contact` et `Accessibilité` dans la barre utilitaire. Le bouton `Faire un don` ouvre le dialogue depuis n’importe quelle page. En mobile : menu `dialog` plein écran ; le lien `Contact` reste accessible dans le menu.
+Navigation : `Notre approche` · `Programmes` · `Où nous agissons` · `Impact & transparence` · `Ressources` · `Qui sommes-nous` ; `Contact` et `Accessibilité` dans la barre utilitaire. Le bouton `Faire un don` ouvre le dialogue depuis n’importe quelle page. Les libellés de navigation et du bouton de don ne se coupent jamais sur deux lignes ; sous **1300 px**, la navigation complète cède la place au menu compact (`dialog` plein écran) ; le lien `Contact` reste accessible dans le menu.
 
 ## Les innovations majeures
 
@@ -102,7 +102,7 @@ node panafricare-redesign/audit-links.cjs      # vérifie liens locaux, ancres, 
 
 ## Qualité, accessibilité et vérifications faites
 
-- **Desktop** testé à 1440×1000 (et header à 1180×850) ; **mobile** à 390×844, menu mobile à 390×667 ; aucune erreur console ou page. Vérifié après les derniers ajouts : héros, bandes d’ancres, nouvelles grilles, charte, presse, direction, économie incluse, pays, contact.
+- **Desktop** testé à 1440×1000, 1301×300 (navigation complète sur une ligne), 1024×300 (menu compact) et 1180×850 ; **mobile** à 390×844, menu mobile à 390×667 ; aucune erreur console ou page. Vérifié après les derniers ajouts : héros, bandes d’ancres, nouvelles grilles, charte, presse, direction, économie incluse, pays, contact.
 - **Parcours testés via navigateur automatisé** : onglet programme, sélection pays, dialogue de don (étape 1→2→3 succès, Échap), panneau de préférences, filtre impact + recalcul des stats + export CSV, menu mobile + fermeture Échap. Tous les étapes `completed`. Le menu mobile étendu (Ressources inclus) tient à 667 px de haut.
 - **Liens** : 9 pages, **532 liens locaux**, **25 URLs CSS** contrôlés ; aucune ancre cassée, aucun `id` dupliqué, aucun asset externe. Tous les `img` ont un `alt`.
 - **Contrastes** : les accents de texte sur papier/crème/sable utilisent `--terracotta-ink:#a13d19` (6,46 / 5,78 / 5,08:1) au lieu du terre cuite décoratif ; sur fond forêt, les italiques éditoriales passent en soleil (`#f4c553`). Budget visuel AA travaillé sans revendiquer une certification.
