@@ -1,6 +1,8 @@
 # PanAfricare — « Demain se construit avec ceux qui le vivent »
 
-> Maquette de refonte locale du site [panafricare.org](https://panafricare.org/), en français : **neuf pages statiques**, autonomes et sans dépendance à l’exécution. Contenus issus du site public, complétés et réorganisés ; toutes les limites sont signalées.
+> Maquette de refonte **statique** du site [panafricare.org](https://panafricare.org/), en français : **neuf pages statiques**, autonomes et sans dépendance à l’exécution. Contenus issus du site public, complétés et réorganisés ; toutes les limites sont signalées.
+>
+> **Aperçu en ligne :** [gsdiallo.github.io/panafricare-redesign](https://gsdiallo.github.io/panafricare-redesign/) · [code source](https://github.com/gsdiallo/panafricare-redesign). Déploiement automatique à chaque push sur `main` via GitHub Actions (dossier `site/`).
 
 ![Accueil PanAfricare après refonte — héros pleine largeur](previews/01-accueil-desktop.jpg)
 
