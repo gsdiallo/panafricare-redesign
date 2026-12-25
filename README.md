@@ -16,11 +16,12 @@ La refonte s’appuie sur la charte PanAfricare relevée le 25 décembre 2026, p
 - **« Découvrir notre approche » en liquid glass animé** : uniquement sur ce CTA du héro (`btn--glass`) — bord translucide, `backdrop-filter: blur(20px) saturate(1.35)`, reflets mouvants flous, balayage de lumière et ombres internes. Animation ralentie et désactivée par `prefers-reduced-motion` ou le réglage « Réduire les animations ».
 - **Langues FR / EN / PT** : sélecteur dans la barre utilitaire et le volet mobile ; le dialogue « Une mission, trois langues. » indique que le français est disponible, que l’anglais et le portugais sont en préparation, et permet d’être informé. **Aucune traduction automatique n’est publiée** : ces boutons préparent les versions EN/PT, dont les contenus restent à traduire et relire.
 - **Navigation à trois niveaux, inspirée de FTAB** — barre utilitaire noire, puis barre principale **blanche et sticky** ; six entrées, dont cinq à panneau (`Qui sommes-nous`, `Programmes`, `Où nous agissons`, `Impact`, `Agir`) et un lien simple `Contact`. Chaque panneau présente des colonnes thématiques, un lien-tête et des liens secondaires. Mêmes principes de survol, focus, clavier et `aria-current`.
+- **Icônes de sous-menu** : chaque colonne des cinq panneaux porte une vignette thématique (livre, réglages, bouclier, épingle, cœur, épi, personnes, grille, globe, courbe, etc.) et chaque lien secondaire un petit chevron discret. Les 19 colonnes et leurs 54 liens restent lisibles au clavier et sur mobile ; les icônes sont décoratives (`aria-hidden`).
 - **Mobile et tablette** : sous **1300 px**, la barre principale bascule sur `Soutenir` + `Menu`. Le volet plein écran reprend les groupes en accordéon ; `aria-expanded`, `inert`, piège de focus, fermeture avec Échap et retour du focus sont gérés. La navigation ne se coupe jamais sur deux lignes (vérifié à 1024, 1301 et 1440 px).
 - **Complétude** : un audit de contenu (90 faits de la source comparés aux pages, 21 présents / 28 partiels / 41 absents) a conduit à ajouter le conseil d’administration et l’équipe du siège, le renforcement des capacités en pratique, les partenariats avec les entreprises, les chiffres de contexte et les archives pays. Les sept portraits pays sont enrichis de repères sourcés et datés.
 
-![Méga-menu Programmes : panneau en quatre colonnes](previews/07-mega-menu-desktop.jpg)
-![Menu mobile : accordéon Programmes ouvert](previews/08-menu-mobile.jpg)
+![Méga-menu Qui sommes-nous : une icône thématique sur chaque colonne](previews/07-mega-menu-desktop.jpg)
+![Menu mobile : accordéon Qui sommes-nous avec les icônes de sous-menu](previews/08-menu-mobile.jpg)
 ![Langues : le dialogue de préparation FR / EN / PT](previews/09-langue-dialog.jpg)
 
 ## Lancer le site

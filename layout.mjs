@@ -34,7 +34,10 @@ const ICON_PATHS = {
   'eye': '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
   'globe': '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20Z"/>',
   'spark': '<path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4Z"/>',
-  'leaf': '<path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-10 0 12-5 17-10 17Z"/><path d="M4 21c3-7 8-10 12-12"/>'
+  'leaf': '<path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-10 0 12-5 17-10 17Z"/><path d="M4 21c3-7 8-10 12-12"/>',
+  'book': '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+  'chart': '<path d="M3 3v18h18"/><path d="m7 15 4-4 4 3 5-6"/>',
+  'grid': '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'
 };
 
 export function icon(name, cls = '') {

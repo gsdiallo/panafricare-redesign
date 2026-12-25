@@ -123,3 +123,16 @@
 .pcm-lang__btn.is-current{background:#f3ede5;color:#1b1a18}
 .pcm-lang__btn.is-current:hover,.pcm-lang__btn.is-current:focus-visible{background:#efc94c;color:#1b1a18}
 @media (max-width:760px){.pcm-mutils button[data-lang-open]{color:#2b2a27}}
+
+/* Icônes de sous-menu : vignette thématique sur chaque colonne, flèche discrète sur chaque lien. */
+.pcm-col__head{gap:.6rem}
+.pcm-col__title{display:flex;align-items:center;gap:.58rem;min-width:0}
+.pcm-col__badge{display:inline-grid;place-items:center;flex:none;width:32px;height:32px;border-radius:10px;background:#f1e8dc;border:1px solid rgba(43,42,39,.11);color:#51483d;transition:background .18s ease,color .18s ease,border-color .18s ease}
+.pcm-col__badge .icon{width:17px;height:17px;margin:0;opacity:1}
+.pcm-col__head>.icon{flex:none;width:16px;height:16px;margin-top:.52rem;opacity:.45}
+.pcm-col__head:hover .pcm-col__badge,.pcm-col__head:focus-visible .pcm-col__badge{background:var(--pcm-teal);border-color:var(--pcm-teal);color:#fbf8f2}
+.pcm-col__links a{display:flex;align-items:flex-start;justify-content:space-between;gap:.65rem;width:100%}
+.pcm-col__link-icon{flex:none;width:13px;height:13px;margin-top:.28rem;opacity:.34;transition:opacity .18s ease,transform .18s ease}
+.pcm-col__links a:hover .pcm-col__link-icon,.pcm-col__links a:focus-visible .pcm-col__link-icon{opacity:1;transform:translateX(2px)}
+@media (max-width:1300px){.pcm-col__badge{width:31px;height:31px;border-radius:9px}.pcm-col__head>.icon{margin-top:.48rem}.pcm-col__link-icon{margin-top:.3rem}}
+@media (prefers-reduced-motion:reduce){.pcm-col__badge,.pcm-col__link-icon{transition:none}}

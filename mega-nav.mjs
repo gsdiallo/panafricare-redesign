@@ -11,6 +11,7 @@ export const MEGA_NAV = [
     "cols": [
       {
         "label": "Notre histoire",
+        "icon": "book",
         "href": "a-propos.html#histoire",
         "desc": "D’Africare en 1970 à PanAfricare : une même conviction, faire avec les communautés.",
         "links": [
@@ -30,6 +31,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Notre méthode",
+        "icon": "sliders",
         "href": "a-propos.html#methode",
         "desc": "Quatre leviers qui se renforcent, au plus près du terrain.",
         "links": [
@@ -53,6 +55,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Gouvernance",
+        "icon": "shield",
         "href": "a-propos.html#gouvernance",
         "desc": "Une direction africaine et des engagements clairs.",
         "links": [
@@ -76,6 +79,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Présence",
+        "icon": "pin",
         "href": "pays.html",
         "desc": "Sept pays, quatre sous-régions, des équipes au plus près des besoins.",
         "links": [
@@ -105,6 +109,7 @@ export const MEGA_NAV = [
     "cols": [
       {
         "label": "Santé",
+        "icon": "heart",
         "href": "programmes.html#health",
         "desc": "Des soins de proximité pour les familles et les communautés.",
         "links": [
@@ -120,6 +125,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Agriculture & sécurité alimentaire",
+        "icon": "wheat",
         "href": "programmes.html#agriculture",
         "desc": "Produire mieux, stabiliser les revenus et nourrir durablement.",
         "links": [
@@ -135,6 +141,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Autonomisation des femmes",
+        "icon": "users",
         "href": "programmes.html#women",
         "desc": "Des revenus, du leadership et une voix qui compte.",
         "links": [
@@ -150,6 +157,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Tous nos programmes",
+        "icon": "grid",
         "href": "programmes.html",
         "desc": "Une approche intégrée, six expertises complémentaires.",
         "links": [
@@ -179,6 +187,7 @@ export const MEGA_NAV = [
     "cols": [
       {
         "label": "Afrique de l’Ouest",
+        "icon": "globe",
         "href": "pays.html#senegal",
         "desc": "Sénégal · Burkina Faso · Nigeria",
         "links": [
@@ -198,6 +207,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Afrique centrale",
+        "icon": "globe",
         "href": "pays.html#tchad",
         "desc": "Tchad : un ancrage depuis 1973.",
         "links": [
@@ -217,6 +227,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Afrique australe",
+        "icon": "globe",
         "href": "pays.html#angola",
         "desc": "Angola · Zimbabwe",
         "links": [
@@ -232,6 +243,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Afrique de l’Est",
+        "icon": "globe",
         "href": "pays.html#kenya",
         "desc": "Kenya : nutrition communautaire à Turkana.",
         "links": [
@@ -258,6 +270,7 @@ export const MEGA_NAV = [
     "cols": [
       {
         "label": "Observer",
+        "icon": "chart",
         "href": "impact.html#tableau-de-bord",
         "desc": "Un tableau de bord ouvert pour suivre ce qui compte.",
         "links": [
@@ -273,6 +286,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Nos preuves",
+        "icon": "check",
         "href": "impact.html#heritage",
         "desc": "Des résultats documentés, dans le temps long.",
         "links": [
@@ -292,6 +306,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Transparence",
+        "icon": "eye",
         "href": "impact.html#redevabilite",
         "desc": "Nos engagements de redevabilité et de sauvegarde.",
         "links": [
@@ -311,6 +326,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Ressources",
+        "icon": "ear",
         "href": "ressources.html",
         "desc": "Comprendre, partager, écrire juste.",
         "links": [
@@ -344,6 +360,7 @@ export const MEGA_NAV = [
     "cols": [
       {
         "label": "Soutenir",
+        "icon": "heart",
         "href": "agir.html#donner",
         "desc": "Choisissez le montant et l’affectation qui vous ressemblent.",
         "links": [
@@ -363,6 +380,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "S’engager",
+        "icon": "users",
         "href": "agir.html#benevolat",
         "desc": "Du bénévolat à la carrière, plusieurs façons d’agir.",
         "links": [
@@ -382,6 +400,7 @@ export const MEGA_NAV = [
       },
       {
         "label": "Aller plus loin",
+        "icon": "compass",
         "href": "informations.html",
         "desc": "Comprendre nos engagements, partager un signalement.",
         "links": [

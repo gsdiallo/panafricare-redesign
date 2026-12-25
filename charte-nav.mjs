@@ -5,9 +5,9 @@ export function renderHeader(page, { icon, esc, brand }) {
     const isCurrent = m.pages.includes(page);
     const current = isCurrent ? ' aria-current="' + (m.href === page ? 'page' : 'true') + '"' : '';
     const cols = m.cols.map(c => {
-      const links = c.links.map(l => '<li><a href="' + l[1] + '">' + esc(l[0]) + '</a></li>').join('');
+      const links = c.links.map(l => '<li><a href="' + l[1] + '"><span>' + esc(l[0]) + '</span>' + icon('arrow-right', 'pcm-col__link-icon') + '</a></li>').join('');
       return '<div class="pcm-col">' +
-        '<a class="pcm-col__head" href="' + c.href + '"><span>' + esc(c.label) + '</span>' + icon('arrow-up-right') + '</a>' +
+        '<a class="pcm-col__head" href="' + c.href + '"><span class="pcm-col__title"><span class="pcm-col__badge" aria-hidden="true">' + icon(c.icon || 'compass') + '</span><span>' + esc(c.label) + '</span></span>' + icon('arrow-up-right') + '</a>' +
         '<p class="pcm-col__desc">' + esc(c.desc) + '</p>' +
         '<ul class="pcm-col__links">' + links + '</ul>' +
         '</div>';
