@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { head, header, footer, prefsDialog, donateDialog } from './layout.mjs';
+import { head, header, footer, prefsDialog, donateDialog, langDialog } from './layout.mjs';
 import { homeBody } from './home.mjs';
 import { programmesPage, impactPage } from './pages-core.mjs';
 import { agirPage, aProposPage, informationsPage } from './pages-more.mjs';
@@ -51,6 +51,7 @@ for (const p of pages) {
     footer(),
     prefsDialog(),
     donateDialog(),
+    langDialog(),
     '</body>',
     '</html>',
     ''

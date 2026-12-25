@@ -67,7 +67,7 @@ export function head({ title, description, page, image = 'assets/img/og-panafric
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="theme-color" content="#006b61">
+  <meta name="theme-color" content="#2b2a27">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="PanAfricare">
@@ -271,6 +271,38 @@ export function donateDialog() {
         </section>
       </form>
     </div>
+  </div>
+</dialog>
+`;
+}
+
+
+export function langDialog() {
+  return `
+<dialog class="dialog lang-dialog" id="lang-dialog" aria-labelledby="lang-title">
+  <div class="dialog__inner">
+    <button class="dialog-close dialog-close--dark" type="button" data-close-dialog aria-label="Fermer le choix de langue">${icon('x')}</button>
+    <p class="eyebrow">Langues · Languages · Idiomas</p>
+    <h2 id="lang-title">Une mission, trois langues.</h2>
+    <p class="dialog__lede">Le site est publié en français. Les versions anglaise et portugaise sont en préparation : les boutons de langue sont déjà en place pour les annoncer et recueillir vos besoins.</p>
+    <ul class="lang-list">
+      <li class="lang-option lang-option--current">
+        <span class="lang-option__code">FR</span>
+        <span class="lang-option__copy"><strong>Français</strong><small>La version complète, disponible maintenant</small></span>
+        <span class="lang-option__state">Disponible</span>
+      </li>
+      <li class="lang-option">
+        <span class="lang-option__code">EN</span>
+        <span class="lang-option__copy"><strong lang="en">English</strong><small lang="en">The English edition is in preparation.</small></span>
+        <a class="lang-option__link" href="mailto:contact@panafricare.org?subject=English%20edition%20of%20panafricare.org" lang="en">Be informed ${icon('arrow-up-right')}</a>
+      </li>
+      <li class="lang-option">
+        <span class="lang-option__code">PT</span>
+        <span class="lang-option__copy"><strong lang="pt">Português</strong><small lang="pt">A edição em português está em preparação.</small></span>
+        <a class="lang-option__link" href="mailto:contact@panafricare.org?subject=Edi%C3%A7%C3%A3o%20portuguesa%20de%20panafricare.org" lang="pt">Ser informado(a) ${icon('arrow-up-right')}</a>
+      </li>
+    </ul>
+    <p class="dialog__fine">Aucune traduction automatique n’est publiée. Écrivez-nous pour être prévenu·e de la mise en ligne ou pour aider à relire les versions anglaises et portugaises.</p>
   </div>
 </dialog>
 `;

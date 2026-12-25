@@ -6,17 +6,22 @@
 
 ![Accueil PanAfricare — héros pleine largeur, charte Panafricare](previews/01-accueil-desktop.jpg)
 
-## Révision : la charte PanAfricare et une navigation à trois niveaux
+## Dernière direction : crème, gris foncé et enfants en filigrane
 
-Après une première direction « forêt » jugée trop éloignée de la marque, cette version revient à la **charte réelle relevée sur panafricare.org le 25 décembre 2026**.
+La refonte s’appuie sur la charte PanAfricare relevée le 25 décembre 2026, puis réorientée après retours : **moins de vert**, davantage de **crème #f4efea**, de **papier #fbf8f2** et de **gris foncé #2b2a27**. Les accents de marque restent présents avec parcimonie (orange/terre cuite, jaune doux, corail, bleu ciel) ; aucun grand aplat vert ne subsiste.
 
-- **Identité** : logo horizontal officiel, blanc sur les fonds sombres et décliné en encre profonde pour le header. Typographies **Poppins** (auto-hébergée, SIL OFL) pour la structure et **Georgia** (police système) pour l’accent éditorial. La palette reprend le **teal #00baa3 / #006b61**, le **corail #d55342**, le **jaune #efc94c**, l’**orange #dd6427** et le **bleu ciel #2780ba**, sur des surfaces majoritairement blanches et vert d’eau très clair. Fin de la dominance forêt.
-- **Navigation inspirée du site FTAB** — barre utilitaire noire, puis barre principale **blanche et sticky** ; six entrées, dont cinq à panneau (`Qui sommes-nous`, `Programmes`, `Où nous agissons`, `Impact`, `Agir`) et un lien simple `Contact`. Chaque panneau présente des **colonnes thématiques**, un lien-tête et des liens secondaires : trois niveaux, lisibles et scannables. Les mêmes principes de survol, focus, clavier et `aria-current` sont appliqués.
-- **Mobile et tablette** : sous **1300 px**, la barre principale bascule sur `Soutenir` + `Menu`. Le volet plein écran reprend les mêmes groupes en accordéon ; `aria-expanded`, `inert`, piège de focus, fermeture avec Échap et retour du focus sont gérés. La navigation ne se coupe jamais sur deux lignes (vérifié à 1024, 1301 et 1440 px).
+- **Identité** : logo horizontal officiel, blanc sur les fonds sombres et décliné en encre `#272420` pour le header. **Poppins** (auto-hébergée, SIL OFL) pour la structure et **Georgia** (police système) pour l’accent éditorial.
+- **Héro plus clair** : photo de productrice pleine largeur, voile neutre allégé. Au-delà de 1300 px, dégradé latéral discret à droite (l’opacité monte à 0,64 au bord droit) ; à 1001–1300 px, dégradé latéral adapté à la colonne de texte ; sous 1000 px et 760 px, dégradés verticaux plus doux. Ombres portées légères sur le titre et le chapeau pour maintenir la lecture sans assombrir la photo.
+- **Enfants en filigrane** : `assets/img/watermark-enfants.webp` (1200×800, dérivé de `kids.webp`, encre sépia, alpha calculé sur la luminance, bords adoucis). Il est posé sur les héros intérieurs, le manifeste d’accueil et la section don. C’est un élément d’ambiance, pas une preuve de programme.
+- **« Découvrir notre approche » en liquid glass animé** : uniquement sur ce CTA du héro (`btn--glass`) — bord translucide, `backdrop-filter: blur(20px) saturate(1.35)`, reflets mouvants flous, balayage de lumière et ombres internes. Animation ralentie et désactivée par `prefers-reduced-motion` ou le réglage « Réduire les animations ».
+- **Langues FR / EN / PT** : sélecteur dans la barre utilitaire et le volet mobile ; le dialogue « Une mission, trois langues. » indique que le français est disponible, que l’anglais et le portugais sont en préparation, et permet d’être informé. **Aucune traduction automatique n’est publiée** : ces boutons préparent les versions EN/PT, dont les contenus restent à traduire et relire.
+- **Navigation à trois niveaux, inspirée de FTAB** — barre utilitaire noire, puis barre principale **blanche et sticky** ; six entrées, dont cinq à panneau (`Qui sommes-nous`, `Programmes`, `Où nous agissons`, `Impact`, `Agir`) et un lien simple `Contact`. Chaque panneau présente des colonnes thématiques, un lien-tête et des liens secondaires. Mêmes principes de survol, focus, clavier et `aria-current`.
+- **Mobile et tablette** : sous **1300 px**, la barre principale bascule sur `Soutenir` + `Menu`. Le volet plein écran reprend les groupes en accordéon ; `aria-expanded`, `inert`, piège de focus, fermeture avec Échap et retour du focus sont gérés. La navigation ne se coupe jamais sur deux lignes (vérifié à 1024, 1301 et 1440 px).
 - **Complétude** : un audit de contenu (90 faits de la source comparés aux pages, 21 présents / 28 partiels / 41 absents) a conduit à ajouter le conseil d’administration et l’équipe du siège, le renforcement des capacités en pratique, les partenariats avec les entreprises, les chiffres de contexte et les archives pays. Les sept portraits pays sont enrichis de repères sourcés et datés.
 
 ![Méga-menu Programmes : panneau en quatre colonnes](previews/07-mega-menu-desktop.jpg)
 ![Menu mobile : accordéon Programmes ouvert](previews/08-menu-mobile.jpg)
+![Langues : le dialogue de préparation FR / EN / PT](previews/09-langue-dialog.jpg)
 
 ## Lancer le site
 
@@ -37,7 +42,7 @@ Depuis la racine du workspace : `node panafricare-redesign/serve.cjs 4173`. Le s
 ## Le parti pris éditorial
 
 - **Raconter par les preuves** : héros pleine largeur sur une photo de productrice ; bande de preuves 1970 → 2020 ; cartes d’impact héritées d’Africare, datées et qualifiées comme telles. Un chiffre sans période identifiable n’est pas présenté comme un résultat actuel.
-- **Une expérience de lecture guidée** : chapitres numérotés, grandes bandes d’ancres soulignées d’un ruban teal / corail / jaune / ciel, typographie forte, photographies pleine ampleur. Le motif de tissage original ne reproduit pas un motif ethnique identifié ; il est utilisé avec parcimonie.
+- **Une expérience de lecture guidée** : chapitres numérotés, grandes bandes d’ancres soulignées d’un ruban corail / or / bleu, typographie forte, photographies pleine ampleur. Le motif de tissage original ne reproduit pas un motif ethnique identifié ; il est utilisé avec parcimonie.
 - **Une média de terrain, pas une vitrine** : programme en onglets accessible, carte Afrique à 7 pays (SVG Natural Earth + liste de boutons), lexique éditorial, ateliers, dossier « Informations & confiance ».
 - **Rien d’inventé** : les chiffres de l’observatoire sont une **démo explicitement étiquetée**. Les seuls résultats réels sont les repères d’héritage Africare, sourcés et datés (voir plus bas).
 
@@ -64,7 +69,7 @@ Les panneaux du menu pointent également vers les ancres utiles : `#contexte`, `
 3. **Redevabilité by design** — séparation nette entre héritage sourcé et démonstration ; documents non validés marqués `À publier` ; limites de la maquette écrites noir sur blanc ; canal de signalement proposé.
 4. **Confort de lecture** — texte agrandi, contraste renforcé, animations réduites, persistés dans `localStorage` (`paf-prefs`). Respecte aussi `prefers-reduced-motion`. Aucune préférence n’est envoyée ailleurs.
 5. **Carte accessible** — l’Afrique est en SVG (Natural Earth, Mercator, 7 pays focus). Boutons pays et panneau descriptif synchronisés ; le SVG n’est pas un piège au clavier.
-6. **100 % local, économe** — aucun script externe, cookie, tracker, CDN ou appel réseau automatique. CSS, JS, polices WOFF2 et images dans `site/assets/`. Environ **2,7 Mo**. Seule URL externe : un lien volontaire vers OpenStreetMap sur la page contact.
+6. **100 % local, économe** — aucun script externe, cookie, tracker, CDN ou appel réseau automatique. CSS, JS, polices WOFF2 et images dans `site/assets/`. Environ **2,9 Mo**. Seule URL externe : un lien volontaire vers OpenStreetMap sur la page contact.
 
 ## Ce qui est branché — et ce qui ne l’est pas
 
@@ -77,6 +82,7 @@ Les panneaux du menu pointent également vers les ancres utiles : `#contexte`, `
 | Documents, politiques | « À publier » | publier les versions approuvées par la gouvernance |
 | Images | banque locale issue de la médiathèque Panafricare | vérifier licences et consentements (voir `CREDITS.md`) |
 | Profils de direction | noms, rôles et notices issus des pages publiques | confirmer fonctions et parcours avant publication |
+| Langues | sélecteur FR / EN / PT et dialogue de préparation | publier les versions EN/PT uniquement après traduction et relecture humaines |
 | Contact | `mailto:`, `tel:` et lien OpenStreetMap | adresse surveillée et mentions légales validées |
 
 ## Structure du dossier
@@ -87,7 +93,7 @@ panafricare-redesign/
 │   ├── index.html · programmes.html · impact.html · agir.html · a-propos.html
 │   ├── informations.html · ressources.html · pays.html · contact.html
 │   └── assets/{css,js,img,fonts}
-├── previews/                   # 8 captures : desktop, mobile, méga-menu, menu mobile
+├── previews/                   # 9 captures : desktop, mobile, méga-menu, menu mobile et dialogue de langues
 ├── build-site.mjs               # assemble les 9 pages statiques
 ├── layout.mjs · site-data.mjs · home.mjs · pages-core.mjs · pages-more.mjs · pages-extra.mjs
 ├── mega-nav.mjs · charte-nav.mjs · content-supplements.mjs   # nav 3 niveaux + compléments éditoriaux
@@ -116,8 +122,9 @@ node panafricare-redesign/audit-links.cjs      # vérifie liens locaux, ancres, 
 
 - **Desktop** : 1440×1000, 1301×300, 1024×300 ; **mobile** : 390×844, menu à 390×667. Vérifiés après la révision : tous les hauts de pages intérieures, héros, bandes d’ancres, 5 stats de contexte, conseil, capacités, partenariats, archives pays, direction, dashboard, héritage et don.
 - **Parcours testés via navigateur automatisé** : ouverture du méga-menu `Programmes` au clic, menu mobile avec accordéon, onglets programme, sélection pays, dialogue de don (étape 1→2→3 succès), préférences, filtre impact + recalcul + CSV, FAQ. La fermeture avec Échap, les flèches, le survol et le piège de focus sont implémentés dans `nav-charte.js` ; ils restent à vérifier avec un lecteur d’écran réel.
+- **Langues et CTA** : ouverture du dialogue « Une mission, trois langues. » par le bouton FR actif, du dialogue de don et des préférences de lecture depuis le header ; ligne Langues présente dans le volet mobile. Aucune erreur JavaScript lors de ces parcours. Les animations CSS du CTA en verre liquide sont neutralisées par le réglage « Réduire les animations » ; le mouvement n’a pas été mesuré image par image.
 - **Liens** : 9 pages, **1 180 liens locaux**, **27 URLs CSS** contrôlés ; aucune ancre cassée, aucun `id` dupliqué, aucun asset externe. Tous les `img` ont un `alt`.
-- **Contrastes** : les accents de texte sur papier/crème utilisent l’encre terre cuite (`--terracotta-ink:#a53f1d`) plutôt que le terre cuite décoratif ; sur fond teal foncé, les italiques passent en jaune / blanc. Les cartes méthode et les 4 accents reprennent la palette de la source. Budget visuel AA travaillé sans revendiquer une certification.
+- **Contrastes** : sur les surfaces crème/papier, textes en encre `#242321`, textes secondaires `#665e54`, accents de texte terre cuite `#a53f1d` ; sur charbon `#2b2a27` et ses variantes, textes crème/blanc et italiques jaunes ou blancs. Le voile du héro a été allégé et vérifié à 1440, 1301, 1024, 900 et 390 px ; la lecture reste confortable sur la photo. Les cartes méthode gardent un accent charbon puis corail/or/ciel. Budget visuel AA travaillé sans revendiquer une certification.
 - **Accessibilité** : `lang=fr`, titres hiérarchisés, skip link, focus visible, `aria-current`, `aria-expanded`, `aria-controls`, `aria-hidden`, `inert` sur le volet mobile, onglets WAI-ARIA avec flèches, `alt` sur toutes les images, `prefers-reduced-motion`, `scrollbar-gutter: stable`.
 - **Non fait** : audit RGAA/WCAG externe, test avec lecteurs d’écran réels, tests utilisateurs, tests de performance réseau. Cette maquette ne doit pas être présentée comme « certifiée accessible ».
 

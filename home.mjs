@@ -110,7 +110,7 @@ export function homeBody() {
       <p class="hero__lede">PanAfricare accompagne les communautés africaines pour plus de santé, de sécurité alimentaire et de pouvoir d’agir. Pas à leur place : <strong>à leurs côtés.</strong></p>
       <div class="hero__actions">
         <a class="btn btn--sun btn--lg" href="agir.html#donner" data-donate-open>Je soutiens leur élan ${icon('arrow-right')}</a>
-        <a class="btn btn--ghost btn--lg" href="#approche">Découvrir notre approche ${icon('arrow-down')}</a>
+        <a class="btn btn--ghost btn--glass btn--lg" href="#approche">Découvrir notre approche ${icon('arrow-down')}</a>
       </div>
       <p class="hero__footnote"><span class="pulse-dot" aria-hidden="true"></span> Six programmes. Quatre leviers. Une seule boussole : les communautés.</p>
     </div>

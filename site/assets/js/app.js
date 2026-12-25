@@ -57,6 +57,11 @@
     }
   }
 
+  var langDialog = $('#lang-dialog');
+  $$('[data-lang-open]').forEach(function (btn) {
+    btn.addEventListener('click', function () { openDialog(langDialog); });
+  });
+
   $$('dialog').forEach(function (dialog) {
     dialog.addEventListener('click', function (event) {
       if (event.target === dialog) dialog.close();

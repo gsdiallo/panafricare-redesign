@@ -27,6 +27,11 @@ export function renderHeader(page, { icon, esc, brand }) {
       '<a class="pcm-util__tel" href="tel:+221338697401">' + icon('phone') + ' +221 33 869 74 01</a>' +
       '<a class="pcm-util__mail" href="mailto:contact@panafricare.org">' + icon('mail') + ' contact@panafricare.org</a>' +
       '<span class="pcm-util__grow"></span>' +
+      '<span class="pcm-lang" role="group" aria-label="Langue du site">' +
+        '<button class="pcm-lang__btn is-current" type="button" data-lang-open aria-haspopup="dialog" aria-controls="lang-dialog" aria-current="true" aria-label="Français — langue actuelle">FR</button>' +
+        '<button class="pcm-lang__btn" type="button" data-lang-open aria-haspopup="dialog" aria-controls="lang-dialog" aria-label="English — version en préparation">EN</button>' +
+        '<button class="pcm-lang__btn" type="button" data-lang-open aria-haspopup="dialog" aria-controls="lang-dialog" aria-label="Português — versão em preparação">PT</button>' +
+      '</span>' +
       '<span class="pcm-util__note">Héritage Africare depuis 1970</span>' +
       '<a class="pcm-util__link" href="contact.html">Contact</a>' +
       '<button class="pcm-util__btn" type="button" data-prefs-open>' + icon('sliders') + ' Confort de lecture</button>' +
@@ -42,6 +47,7 @@ export function renderHeader(page, { icon, esc, brand }) {
           '<li><a href="index.html">Accueil</a></li>' +
           '<li><a href="informations.html#accessibilite">Accessibilité</a></li>' +
           '<li><button type="button" data-prefs-open>' + icon('sliders') + ' Confort de lecture</button></li>' +
+          '<li><button type="button" data-lang-open aria-haspopup="dialog" aria-controls="lang-dialog">' + icon('globe') + ' Langues · FR / EN / PT</button></li>' +
         '</ul>' +
         '<ul class="pcm-nav__list">' + top + contact + '</ul>' +
         '<div class="pcm-mfoot">' +

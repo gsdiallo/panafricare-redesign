@@ -17,6 +17,7 @@ Toutes les photos proviennent de la **médiathèque publique de Panafricare** (W
 | `women.webp` | `2195-pexels-omotayo-tajudeen-3213283-scaled.jpg` | **Pexels** — Omotayo Tajudeen |
 | `youth.webp` | `2204-pexels-tima-miroshnichenko-6509144-scaled.jpg` | **Pexels** — Tima Miroshnichenko |
 | `kids.webp` | `2208-pexels-shelagh-murphy-2883380-scaled.jpg` | **Pexels** — Shelagh Murphy |
+| `watermark-enfants.webp` | dérivé de `kids.webp` | **Pexels** — Shelagh Murphy ; filigrane décoratif, alpha calculé sur la luminance (encre sépia `41,36,31`, bords adoucis) — même vigilance consentement |
 | `swing.webp` | `2207-pexels-git-stephen-gitau-1686467-1.jpg` | **Pexels** — Git Stephen Gitau |
 | `favicon.png`, `apple-touch-icon.png` | recadrages de l’emblème PanAfricare | marque de l’organisation, usage de maquette |
 
@@ -26,7 +27,7 @@ Fichiers complémentaires téléchargés mais **non utilisés** dans le site : a
 
 ## Marque et logo
 
-- **Logo officiel horizontal** : `research/brand/logo-horizontal-official.png`, téléchargé depuis https://panafricare.org/wp-content/uploads/2021/01/logo-horizontal.png (555×221, alpha). Il est recadré à son contenu utile puis décliné en encre `#00473f` (`site/assets/img/logo-official-ink.png`) et en blanc (`site/assets/img/logo-official-white.png`) pour les fonds sombres. Le logotype et le signe ® sont ceux de la source, pas une recomposition typographique.
+- **Logo officiel horizontal** : `research/brand/logo-horizontal-official.png`, téléchargé depuis https://panafricare.org/wp-content/uploads/2021/01/logo-horizontal.png (555×221, alpha). Il est recadré à son contenu utile puis décliné en encre `#272420` (`site/assets/img/logo-official-ink.png`) et en blanc (`site/assets/img/logo-official-white.png`) pour les fonds sombres. Le logotype et le signe ® sont ceux de la source, pas une recomposition typographique.
 - Les anciennes marques de la maquette forêt (emblème recoloré, wordmark en Fraunces) ont été retirées du site. Le logo reste une déclinaison de maquette : faire valider les usages et tailles auprès de PanAfricare avant publication.
 
 ## Typographies
@@ -48,7 +49,7 @@ La structure et les interactions du menu à trois niveaux (barre utilitaire, bar
 
 Sources publiques de panafricare.org consultées les 23 et 25 décembre 2026 : pages et médias via l’API WordPress et les pages publiques. Copies : `research/pages-list.json`, `research/pages-content.json`, `research/media-list.json`.
 
-- Récits et chiffres « héritage Africare » (Nigeria CUBS OVC 2009–2014 ; Zimbabwe, prix InterAction 2010 (Best Practice Award for Access to Markets, Nutrition and Value Chain Development) ; Tchad contre l’onchocercose 1992–2003 ; 1970 / 2020 ; 38 pays ; ~2 Md USD ; 7 pays ; 100 % des équipes africaines) : repris des contenus publiés par l’organisation, avec période indiquée. Ce ne sont pas des résultats d’évaluation produits par la maquette.
+- Récits et chiffres « héritage Africare » (Nigeria CUBS OVC 2009–2014 ; Zimbabwe, Best Practice Award for Access to Markets, Nutrition and Value Chain Development (2010) ; Tchad contre l’onchocercose 1992–2003 ; 1970 / 2020 ; 38 pays ; ~2 Md USD ; 7 pays ; 100 % des équipes africaines) : repris des contenus publiés par l’organisation, avec période indiquée. Ce ne sont pas des résultats d’évaluation produits par la maquette.
 - Textes réécrits pour la maquette (manifeste, transitions, appels à l’action, microcopie, mise en récit des programmes, FAQ, glossaire, charte éditoriale, presse) : rédaction de maquette, **à faire valider par PanAfricare**.
 - **Ajouts de contenu issus de la source** : développement économique inclusif (page « economic-development ») ; « effet Panafricare » et motif du tissage (page « what-we-do ») ; six clés du centre médias (page « media-center ») ; profils de direction, conseil d’administration et équipe du siège ; sept portraits pays avec archives programmatiques 2015–2021 ; **renforcement des capacités en pratique** ; **partenariats avec les entreprises** ; **chiffres de contexte** ; coordonnées (page « contact-us »). L’inventaire comparatif figure dans `research/content-gap-audit-draft.md`.
 - Les chiffres de pays détaillés sont ceux publiés par l’organisation : Tchad onchocercose 1992–2003 = 2 673 994 personnes traitées, IEEWEP = +70 % de revenus en moyenne pour plus de 1 000 femmes du sud du Tchad en trois ans ; Burkina Faso Rassomdé = 30 ha irrigués et 617 USD de revenu hors-saison par ménage ; Nigeria CUBS OVC 2009–2014 = 54 667 enfants et 12 500 ménages ; Angola polio = 3 650 volontaires formés ; etc. Ils restent à faire valider et à actualiser avant publication.
@@ -72,3 +73,10 @@ Sources publiques de panafricare.org consultées les 23 et 25 décembre 2026 : p
 3. Faire relire les contenus, chiffres historiques, rôles, gouvernance, politiques et mentions légales par PanAfricare.
 4. Brancher des services réels (paiement, emailing, mesure d’impact) avec consentement, sécurité et conservation des données documentées.
 5. Faire un audit d’accessibilité externe et tester avec des utilisateurs.
+
+## Direction crème / gris foncé et langues
+
+- Les tokens de la direction finale (crème `#f4efea`, papier `#fbf8f2`, charbon `#2b2a27`, encre `#242321`) et les surcharges sont dans `site/assets/css/charte.css` et `site/assets/css/nav-charte.css` ; le logo est recoloré en `#272420`.
+- Le filigrane `watermark-enfants.webp` est dérivé de `kids.webp` (Pexels — Shelagh Murphy). C’est un usage décoratif de maquette ; il ne prouve aucune participation et doit être retiré si le consentement d’image n’est pas confirmé.
+- Le CTA « Découvrir notre approche » (`btn--glass`) est une création CSS locale ; aucune bibliothèque tierce n’est chargée.
+- Le sélecteur FR / EN / PT annonce les éditions anglaise et portugaise en préparation ; aucune traduction automatique n’est publiée. Les textes de ces versions restent à produire et à relire.
