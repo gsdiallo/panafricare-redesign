@@ -105,7 +105,7 @@ export function homeBody() {
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero__inner">
     <div class="hero__copy">
-      <p class="eyebrow eyebrow--light">Depuis 1970 · 7 pays · 4 sous-régions</p>
+      <p class="eyebrow eyebrow--light">Héritage Africare depuis 1970 · 7 pays</p>
       <h1 id="hero-title">Demain se construit <br><em>avec</em> ceux qui le vivent.</h1>
       <p class="hero__lede">PanAfricare accompagne les communautés africaines pour plus de santé, de sécurité alimentaire et de pouvoir d’agir. Pas à leur place : <strong>à leurs côtés.</strong></p>
       <div class="hero__actions">
@@ -264,7 +264,7 @@ export function homeBody() {
     </div>
   </section>
 
-  <section class="story" aria-labelledby="story-title">
+  <section class="story" id="story" aria-labelledby="story-title">
     <figure class="story__bg">
       ${img('kids', 'Des enfants sourient, rassemblés devant un ciel lumineux.', '')}
       <figcaption>Photo d’illustration : Shelagh Murphy / Pexels, via la médiathèque Panafricare.</figcaption>

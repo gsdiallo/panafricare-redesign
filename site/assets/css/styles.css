@@ -23,8 +23,8 @@
   --on-dark-muted:rgba(246,240,227,.78);
   --on-dark-faint:rgba(246,240,227,.58);
   --line-dark:rgba(246,240,227,.19);
-  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
-  --font-sans:"DM Sans","Segoe UI",system-ui,sans-serif;
+  --font-display:"Poppins","Segoe UI",system-ui,sans-serif;
+  --font-sans:"Poppins","Segoe UI",system-ui,sans-serif;
   --container:1340px;
   --gutter:clamp(20px,4vw,56px);
   --section-pad:clamp(4.2rem,7.4vw,8rem);

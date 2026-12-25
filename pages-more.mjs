@@ -1,6 +1,7 @@
 
 import { PROGRAMS, THEMES, COUNTRIES, METHODS, INDICATORS, FAQ, LEGACY } from './site-data.mjs';
 import { icon, img, esc, pageHero } from './layout.mjs';
+import { boardHtml, capacityHtml, partnershipHtml } from './content-supplements.mjs';
 import { methodsGrid, legacyGrid, quickGive } from './home.mjs';
 import { ctaBand } from './pages-core.mjs';
 
@@ -145,8 +146,8 @@ export function aProposPage() {
   const timeline = [
     { year: '1970', title: 'Africare voit le jour.', text: 'Une vocation : travailler aux côtés des communautés africaines. Cinquante ans plus tard, cet héritage représente près de 2 milliards de dollars investis dans 38 pays africains.' },
     { year: '1973 → 1990', title: 'L’ancrage s’élargit.', text: 'Tchad (1973), Burkina Faso (1974), Sénégal (1976), Nigeria (1978), Zimbabwe (1981) et Angola (1990) : six pays, des équipes et une expérience qui s’enracinent.' },
-    { year: '2010', title: 'Le soja du Zimbabwe distingué.', text: 'Le projet de chaîne de valeur du soja reçoit le prix InterAction de l’innovation. Cinq ans plus tard, trois unités de transformation communautaires étaient encore actives.' },
-    { year: '2020', title: 'PanAfricare, une nouvelle étape.', text: 'En juillet 2020, PanAfricare est créée à Dakar. Elle prolonge l’héritage d’Africare avec des équipes et une gouvernance africaines, au plus près des besoins.' },
+    { year: '2010', title: 'Le soja du Zimbabwe distingué.', text: 'Le projet de chaîne de valeur du soja reçoit le « Best Practice Award for Access to Markets, Nutrition and Value Chain Development » d’InterAction. Cinq ans plus tard, trois unités de transformation communautaires étaient encore actives.' },
+    { year: '2020', title: 'PanAfricare, une nouvelle étape.', text: 'En juillet 2020, PanAfricare est créée à Dakar. La même année, Africare annonce l’arrêt planifié de ses opérations aux États-Unis et soutient la création de cette entité autonome. Friends of PanAfricare est constitué pour soutenir sa mission ; une grande partie des équipes vient d’Africare.' },
     { year: 'Aujourd’hui', title: 'Sept pays. Une même ambition.', text: 'Santé, nutrition, agriculture, eau, autonomisation des femmes et des jeunes : nos équipes agissent avec les communautés, pour des résultats qui durent.' }
   ];
   const timelineHtml = timeline.map(t => `<li class="timeline__item" data-reveal>
@@ -237,8 +238,11 @@ export function aProposPage() {
         <div class="section-head__side"><p>Quatre leviers traversent tous nos programmes. Ce ne sont pas des accessoires de communication : ce sont nos règles de travail.</p></div>
       </header>
       ${methodsGrid()}
+      ${capacityHtml}
     </div>
   </section>
+
+  ${partnershipHtml}
 
   <section class="section presence" id="presence" aria-labelledby="presence-title">
     <div class="container">
@@ -267,6 +271,7 @@ export function aProposPage() {
           <div class="gov-fact"><span class="gov-fact__num">1970<small>→</small></span><p>l’année de naissance d’Africare, dont PanAfricare poursuit l’héritage depuis 2020.</p></div>
         </div>
       </div>
+      ${boardHtml}
     </div>
   </section>
 
@@ -366,7 +371,7 @@ export function informationsPage() {
           <h2 class="h3" id="mentions-title">Qui parle, <em>et avec quoi.</em></h2>
           <p><strong>Éditeur :</strong> PanAfricare, Dakar, Sénégal — maquette de refonte du site de l’organisation. <strong>Statut :</strong> document de travail local, non publié. Les mentions légales complètes (forme juridique, immatriculation, directeur de publication, hébergeur) restent à ajouter avant mise en ligne.</p>
           <p><strong>Photographies :</strong> images de la médiathèque PanAfricare, dont crédits Pexels, Unsplash et Shutterstock. Elles sont utilisées ici comme visuels d’illustration pour une maquette ; les licences et consentements de diffusion doivent être vérifiés avant publication. Voir le fichier CREDITS.md du dossier de livraison pour le détail.</p>
-          <p><strong>Typographies :</strong> Fraunces et DM Sans, sous licence SIL Open Font License, auto-hébergées. <strong>Carte :</strong> Natural Earth 1:110m, domaine public. <strong>Motif :</strong> création originale pour cette maquette.</p>
+          <p><strong>Typographies :</strong> Poppins, sous licence SIL Open Font License, auto-hébergée ; Georgia (police système) pour les accents éditoriaux. <strong>Logo :</strong> logo horizontal officiel de PanAfricare, recadré et décliné en encre et blanc pour cette maquette. <strong>Carte :</strong> Natural Earth 1:110m, domaine public. <strong>Motif :</strong> création originale pour cette maquette.</p>
           <p><strong>Contenus historiques :</strong> repères d’héritage Africare issus de publications de l’organisation. Les indicateurs du tableau de bord sont des données de démonstration, signalées comme telles, et ne doivent pas être présentés comme des résultats réels.</p>
           <p class="small-note">Cette maquette a été construite entièrement en local. Elle n’inclut aucun paiement, aucun envoi de formulaire et aucun outil d’analyse.</p>
         </section>

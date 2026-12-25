@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { NAV, COUNTRIES, THEMES } from './site-data.mjs';
+import { renderHeader } from './charte-nav.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -10,6 +11,7 @@ const ICON_PATHS = {
   'arrow-right': '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
   'arrow-up-right': '<path d="M7 17 17 7"/><path d="M7 7h10v10"/>',
   'arrow-down': '<path d="M12 5v14"/><path d="m5 12 7 7 7-7"/>',
+  'chevron-down': '<path d="m6 9 6 6 6-6"/>',
   'check': '<path d="M20 6 9 17l-5-5"/>',
   'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
   'menu': '<path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>',
@@ -49,8 +51,9 @@ export function img(name, alt, attrs = '') {
   return `<img src="assets/img/${m.src}" width="${m.width}" height="${m.height}" alt="${esc(alt)}" loading="lazy" decoding="async" ${attrs}>`;
 }
 
-export function brand(theme = 'cream') {
-  return `<a class="brand" href="index.html" aria-label="PanAfricare — Accueil"><img class="brand__mark" src="assets/img/mark-${theme}.png" width="480" height="520" alt=""><span class="brand__word">PanAfricare</span></a>`;
+export function brand(theme = 'ink') {
+  const variant = theme === 'light' ? 'white' : 'ink';
+  return `<a class="brand brand--${variant}" href="index.html" aria-label="PanAfricare — Accueil"><img class="brand__logo" src="assets/img/logo-official-${variant}.png" width="548" height="211" alt=""></a>`;
 }
 
 const EARLY_SCRIPT = `<script>(function(){var d=document.documentElement;d.classList.add('js');try{var p=JSON.parse(localStorage.getItem('paf-prefs')||'{}');if(p.large)d.classList.add('pref-large');if(p.contrast)d.classList.add('pref-contrast');if(p.reduce)d.classList.add('pref-reduce');}catch(e){}})();</script>`;
@@ -64,7 +67,7 @@ export function head({ title, description, page, image = 'assets/img/og-panafric
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="theme-color" content="#0c372b">
+  <meta name="theme-color" content="#006b61">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="PanAfricare">
@@ -74,10 +77,13 @@ export function head({ title, description, page, image = 'assets/img/og-panafric
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/font-4.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-400-latin.woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/charte.css">
+  <link rel="stylesheet" href="assets/css/nav-charte.css">
   ${EARLY_SCRIPT}
   <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/nav-charte.js" defer></script>
 </head>
 <body class="page-${page}">
 <a class="skip-link" href="#contenu">Aller au contenu principal</a>
@@ -85,51 +91,7 @@ export function head({ title, description, page, image = 'assets/img/og-panafric
 }
 
 export function header(page) {
-  const desktopLinks = NAV.map(item => {
-    const target = item.href.split('#')[0];
-    const active = target === page && !item.href.includes('#') ? ' aria-current="page"' : '';
-    return `<a href="${item.href}"${active}>${item.label}</a>`;
-  }).join('\n');
-  const mobileLinks = NAV.map(item => `<a href="${item.href}">${item.label}${icon('arrow-up-right')}</a>`).join('\n');
-  return `
-<div class="utility">
-  <div class="container utility__inner">
-    <span class="utility__place">${icon('pin')} Dakar, Sénégal</span>
-    <a class="utility__tel" href="tel:+221338697401">${icon('phone')} +221 33 869 74 01</a>
-    <span class="utility__note">Organisation africaine indépendante · depuis 1970</span>
-    <a class="utility__link" href="contact.html">Contact</a>
-    <a class="utility__link" href="informations.html#accessibilite">Accessibilité</a>
-  </div>
-</div>
-<header class="site-header" data-header>
-  <div class="container site-header__inner">
-    ${brand('cream')}
-    <nav class="primary-nav" aria-label="Navigation principale">
-      ${desktopLinks}
-    </nav>
-    <div class="header-actions">
-      <button class="icon-btn" type="button" data-prefs-open aria-label="Préférences de lecture" title="Préférences de lecture">${icon('sliders')}</button>
-      <a class="btn btn--sun btn--sm header-donate" href="agir.html#donner" data-donate-open>Faire un don ${icon('arrow-up-right')}</a>
-      <button class="nav-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" data-menu-open aria-label="Ouvrir le menu">${icon('menu')}<span>Menu</span></button>
-    </div>
-  </div>
-</header>
-<dialog class="mobile-menu" id="mobile-menu" aria-labelledby="mobile-menu-title">
-  <div class="mobile-menu__head">
-    ${brand('cream')}
-    <button class="dialog-close" type="button" data-close-dialog aria-label="Fermer le menu">${icon('x')}</button>
-  </div>
-  <p class="eyebrow eyebrow--light" id="mobile-menu-title">Explorer</p>
-  <nav class="mobile-menu__nav" aria-label="Navigation mobile">
-    ${mobileLinks}
-  </nav>
-  <div class="mobile-menu__foot">
-    <a class="btn btn--sun btn--block" href="agir.html#donner" data-donate-open>Faire un don ${icon('arrow-up-right')}</a>
-    <button class="text-button" type="button" data-prefs-open>${icon('sliders')} Préférences de lecture</button>
-    <p><a href="tel:+221338697401">+221 33 869 74 01</a><br><a href="mailto:contact@panafricare.org">contact@panafricare.org</a></p>
-  </div>
-</dialog>
-`;
+  return renderHeader(page, { icon, esc, brand });
 }
 
 export function footer() {
@@ -152,7 +114,7 @@ export function footer() {
     </div>
     <div class="footer__grid">
       <div class="footer__about">
-        ${brand('cream')}
+        ${brand('light')}
         <p>Organisation africaine indépendante, enracinée dans l’héritage d’Africare. Santé, nutrition, agriculture, eau et autonomisation des communautés.</p>
         <address>Villa N°8280, Sicap Sacré Coeur 1,<br>Rue SC155, Dakar, Sénégal</address>
         <p class="footer__contact"><a href="tel:+221338697401">+221 33 869 74 01</a><br><a href="mailto:contact@panafricare.org">contact@panafricare.org</a></p>
@@ -224,7 +186,7 @@ export function donateDialog() {
 <dialog class="dialog donate" id="donate-dialog" aria-labelledby="donate-title">
   <div class="donate-shell">
     <aside class="donate-aside">
-      <div class="donate-aside__brand">${brand('cream')}</div>
+      <div class="donate-aside__brand">${brand('light')}</div>
       <p class="eyebrow eyebrow--light">Votre don, en confiance</p>
       <h2>Ce qui <em>compte</em>, c’est ce qui reste.</h2>
       <ul class="donate-aside__points">

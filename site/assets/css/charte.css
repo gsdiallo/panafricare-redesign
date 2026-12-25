@@ -1,0 +1,238 @@
+/* PanAfricare — charte 2026 : couche de restitution de l'identité Panafricare.
+   Chargée APRÈS styles.css. Palette réelle : teal vif, corail, or, orange, ciel ; blanc dominant ;
+   Poppins pour la structure, Georgia pour les accents éditoriaux (slogan héros, italiques). */
+:root{
+  --forest:#006b61;
+  --forest-deep:#142421;
+  --forest-soft:#00877a;
+  --paper:#ffffff;
+  --cream:#f3f7f4;
+  --sand:#e7f0ec;
+  --sun:#efc94c;
+  --sun-bright:#ffe28a;
+  --terracotta:#dc6430;
+  --terracotta-ink:#a53f1d;
+  --ink:#17201e;
+  --muted:#53665e;
+  --line:rgba(8,48,40,.14);
+  --line-strong:rgba(8,48,40,.26);
+  --on-dark:#ffffff;
+  --on-dark-muted:rgba(255,255,255,.85);
+  --on-dark-faint:rgba(255,255,255,.66);
+  --line-dark:rgba(255,255,255,.2);
+  --font-display:"Poppins","Segoe UI",system-ui,sans-serif;
+  --font-sans:"Poppins","Segoe UI",system-ui,sans-serif;
+  --font-serif:Georgia,"Times New Roman",serif;
+  --teal-vif:#00baa3;
+  --coral:#d55342;
+  --sky:#2780ba;
+  --gold:#efc94c;
+  --orange:#dd6427;
+}
+body{background:#fff;font-size:15.5px;line-height:1.65}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.045em;line-height:1.08}
+.h2{font-weight:700;letter-spacing:-.045em;line-height:1.08}
+.h3{font-weight:600;letter-spacing:-.035em;line-height:1.16}
+.h2 em,h2 em,h3 em,.display em{font-family:var(--font-serif);font-style:italic;font-weight:700;letter-spacing:-.02em;color:var(--terracotta-ink)}
+.eyebrow{font-weight:700;letter-spacing:.14em}
+.btn{font-weight:600}
+.btn--sun{background:var(--terracotta);color:#111916}
+.btn--sun:hover{background:#ed7d45}
+.btn--forest:hover{background:#00796c}
+section[id],div[id],article[id]{scroll-margin-top:calc(clamp(72px,5.7vw,92px) + 4px)}
+
+/* ---------- Héros : photo pleine largeur, voile charbon, slogan en Georgia ---------- */
+.hero{background:#122220}
+.hero__copy{width:min(100%,700px)}
+.hero h1{font-family:var(--font-serif);font-size:clamp(3rem,4.45vw,4.6rem);font-weight:700;line-height:1.02;letter-spacing:-.035em;max-width:100%}
+.hero h1 em{font-family:var(--font-serif);font-weight:700;font-style:italic;letter-spacing:-.02em}
+.hero__media{background:#16282a}
+.hero__media::after{background:linear-gradient(90deg,rgba(15,31,30,.02) 0%,rgba(15,31,30,.08) 28%,rgba(15,31,30,.48) 39%,rgba(15,31,30,.87) 48%,rgba(15,31,30,.955) 58%,rgba(15,31,30,.985) 100%),linear-gradient(0deg,rgba(15,31,30,.5) 0%,rgba(15,31,30,0) 30%)}
+.hero__credit{background:rgba(12,28,27,.58)}
+.hero__badge{color:#00473f;font-family:var(--font-display);font-weight:700;box-shadow:0 16px 36px rgba(0,0,0,.15)}
+.hero__badge strong{font-weight:700;letter-spacing:-.04em}
+@media (max-width:1180px){.hero__copy{width:min(100%,620px)}}
+@media (max-width:1000px){
+  .hero__media::after{background:linear-gradient(180deg,rgba(15,31,30,0) 0%,rgba(15,31,30,0) 14%,rgba(15,31,30,.28) 24%,rgba(15,31,30,.72) 33%,rgba(15,31,30,.93) 46%,rgba(15,31,30,.98) 100%),linear-gradient(270deg,rgba(15,31,30,.48) 0%,rgba(15,31,30,0) 50%)}
+  .hero__copy{width:min(100%,680px)}
+}
+@media (max-width:760px){
+  section[id],div[id],article[id]{scroll-margin-top:88px}
+  .hero__media::after{background:linear-gradient(180deg,rgba(15,31,30,0) 0%,rgba(15,31,30,0) 16%,rgba(15,31,30,.22) 25%,rgba(15,31,30,.68) 33%,rgba(15,31,30,.93) 46%,rgba(15,31,30,.98) 100%)}
+  .hero h1{font-size:clamp(2.8rem,11vw,3.6rem)}
+}
+
+/* ---------- Bande de preuves : les quatre couleurs de la charte ---------- */
+.proof-band .fact{--fact-accent:#00baa3;box-shadow:inset 0 4px 0 var(--fact-accent);padding-top:2.25rem}
+.proof-band .fact:nth-child(2){--fact-accent:#d55342}
+.proof-band .fact:nth-child(3){--fact-accent:#efc94c}
+.proof-band .fact:nth-child(4){--fact-accent:#2780ba}
+.fact__num{font-weight:600;letter-spacing:-.045em}
+
+/* ---------- Mission : bloc teal conservé, mais unique ---------- */
+.mission-card{background-color:#006b61;background-image:url("../img/weave-light.svg"),radial-gradient(120% 110% at 100% 0%,#008f82,transparent 62%)}
+.mission-card__item p{font-weight:500;letter-spacing:-.02em}
+.manifesto__copy .lead,.creed__text{font-weight:600;letter-spacing:-.045em}
+
+/* ---------- Quatre approches : écho direct aux quatre cartes colorées du site mère ---------- */
+.method-grid .method-card{--meth-bg:#006b61;--meth-fg:#fff;--meth-soft:rgba(255,255,255,.86);--meth-kicker:#ffe59b;--meth-icon:#efc94c;--meth-icon-fg:#00473f;border-color:transparent;background-color:var(--meth-bg);background-image:url("../img/weave-light.svg");background-size:180px;color:var(--meth-fg)}
+.method-grid .method-card:nth-child(2){--meth-bg:#c34c36;--meth-kicker:#ffe4cf;--meth-icon:#ffe28a}
+.method-grid .method-card:nth-child(3){--meth-bg:#efc94c;--meth-fg:#17201e;--meth-soft:rgba(23,32,30,.82);--meth-kicker:#74340c;--meth-icon:#17201e;--meth-icon-fg:#ffe28a;background-image:url("../img/weave-dark.svg")}
+.method-grid .method-card:nth-child(4){--meth-bg:#0f738e;--meth-kicker:#c6eef7}
+.method-grid .method-card .method-card__num,.method-grid .method-card .method-card__label{color:var(--meth-kicker)}
+.method-grid .method-card .method-card__icon{background:var(--meth-icon);color:var(--meth-icon-fg)}
+.method-grid .method-card h3{color:var(--meth-fg)}
+.method-grid .method-card p:not(.method-card__label){color:var(--meth-soft)}
+.method-grid .method-card:hover{box-shadow:0 18px 38px rgba(11,43,31,.16)}
+
+/* ---------- Géographie : le teal de la marque, sans retour au forêt ---------- */
+.where{background-color:#006b61;background-image:radial-gradient(90% 90% at 88% 20%,rgba(0,186,163,.42),transparent 70%)}
+.map-shape--focus{fill:#efc94c}
+.where__map{background:rgba(255,255,255,.06)}
+
+/* ---------- Héritage : cartes colorées et contrastes justes ---------- */
+.legacy-card--1{color:#15211f}
+.legacy-card--2{background-color:#006b61}
+.legacy-card--4{background-color:#c8563a;color:#111916}
+.legacy-card__value{font-weight:600;letter-spacing:-.04em}
+
+/* ---------- Observatoire, engagement, don : accents de marque ---------- */
+.observatory{background-color:#15525a;background-image:url("../img/weave-light.svg"),radial-gradient(100% 120% at 100% 0%,#1b7776,transparent 65%)}
+.give{background-color:#efc94c;background-image:url("../img/weave-dark.svg")}
+.pledge-card,.stat-card:first-child,.filter-btn[aria-pressed="true"],.program-tab[aria-selected="true"]{background-color:#006b61}
+.currency-pill{background:#003c38;color:#ffe28a}
+.quick-amount input:checked + span{background:#17201e;border-color:#17201e;color:#fff}
+
+/* ---------- Les pages intérieures passent clair : blanc, encre, accents ---------- */
+.page-hero{background-color:var(--cream);background-image:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.page-hero::before{border-color:rgba(0,186,163,.3)}
+.page-hero::after{border-color:rgba(221,100,39,.22)}
+.breadcrumb{color:var(--muted)}
+.breadcrumb a{color:var(--ink)}
+.breadcrumb a:hover{color:var(--forest);text-decoration:underline}
+.page-hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(2.75rem,5.5vw,5.35rem);line-height:1.02;letter-spacing:-.055em;color:var(--ink)}
+.page-hero h1 em{font-family:var(--font-serif);font-weight:700;font-style:italic;letter-spacing:-.02em;color:var(--terracotta-ink)}
+.page-hero__lede{color:var(--muted)}
+.page-hero__path{font-weight:600;letter-spacing:-.07em;color:rgba(0,107,97,.1)}
+.page-hero .eyebrow{color:var(--terracotta-ink)}
+
+/* Bande d’ancres : blanche + ruban tricolore aux couleurs de la charte */
+.anchor-bar{background-color:#fff;background-image:linear-gradient(90deg,#00baa3 0 25%,#d55342 25% 50%,#efc94c 50% 75%,#2780ba 75% 100%);background-repeat:no-repeat;background-size:100% 4px;background-position:left top;color:var(--ink);border-bottom:1px solid var(--line)}
+.anchor-bar__label{color:var(--muted)}
+.anchor-bar a{border-left:1px solid var(--line);color:var(--ink);font-weight:600;letter-spacing:-.035em;padding-top:1.15rem}
+.anchor-bar a::before{color:var(--terracotta-ink)}
+.anchor-bar a:hover,.anchor-bar a:focus-visible{background:var(--forest);color:#fff}
+.anchor-bar a:hover::before,.anchor-bar a:focus-visible::before{color:var(--sun)}
+.anchor-bar a:focus-visible{outline-color:var(--terracotta-ink);outline-offset:-4px}
+
+/* ---------- Grands blocs sombres : charbon ou bleu pétrole, plus de forêt ---------- */
+.cta-band{background-color:#006b61}
+.story{background:#142421}
+.contact-strip{background-color:#dc6430;color:#111916}
+.section.effect{background-color:#102c32;background-image:linear-gradient(110deg,#102c32 0%,#12464a 100%)}
+.press-panel{background-color:#efc94c;color:#17201e}
+.signal-box{background-color:#006b61}
+.site-footer{background-color:#142421}
+.donate-aside{background-color:#006b61}
+.leader-card--lead{background-color:#006b61}
+.about-guide__card--wide{background-color:#006b61}
+.way-card:first-child{background-color:#006b61}
+
+/* ---------- Détails de fidélité à la charte ---------- */
+.skip-link{background:#dd6427;color:#111916}
+.legacy-dot{background:#d55342}
+.about-guide__card--sun{background:#efc94c;color:#17201e}
+.contact-tile__icon,.pillar-card__icon,.contact-note,.way-card__icon{--icon-on:#00473f}
+@media (max-width:760px){
+  .hero h1{line-height:1.03}
+  .page-hero h1{letter-spacing:-.05em}
+}
+
+
+/* ---------- Compléments de contenu audit 2026 : conseil, capacités, partenariats, contexte ---------- */
+.board-block{margin-top:clamp(2.5rem,4vw,4.2rem);padding-top:clamp(1.8rem,3.4vw,3rem);border-top:1px solid var(--line)}
+.board-block__intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);gap:2rem;align-items:end;margin-bottom:1.5rem}
+.board-block__intro h3{font-size:clamp(1.7rem,2.7vw,2.45rem);font-weight:700;letter-spacing:-.04em;margin:.25rem 0 0}
+.board-block__intro h3 em{font-family:var(--font-serif);font-style:italic;font-weight:700;letter-spacing:-.02em;color:var(--terracotta-ink)}
+.board-block__intro p:not(.eyebrow){font-size:.88rem;line-height:1.65;color:var(--muted);max-width:42ch}
+.board-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.board-card{position:relative;padding:1.4rem 1.25rem 1.35rem;background:#fff;border:1px solid var(--line);border-top:4px solid var(--board-accent,var(--teal-vif));border-radius:0 0 20px 20px}
+.board-card:nth-child(1){--board-accent:#00baa3}
+.board-card:nth-child(2){--board-accent:#dd6427}
+.board-card:nth-child(3){--board-accent:#efc94c}
+.board-card:nth-child(4){--board-accent:#2780ba}
+.board-card__role{margin:0 0 .36rem;font-size:.56rem;font-weight:700;line-height:1.5;letter-spacing:.11em;text-transform:uppercase;color:var(--terracotta-ink)}
+.board-card h4{margin:0 0 .42rem;font-size:1.19rem;font-weight:700;line-height:1.15;letter-spacing:-.035em}
+.board-card p:not(.board-card__role){margin:0;font-size:.78rem;line-height:1.62;color:var(--muted)}
+.team-title{margin:1.8rem 0 .75rem;font-size:1.02rem;font-weight:700;letter-spacing:-.02em}
+.team-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.team-list li{padding-top:.75rem;border-top:1px solid var(--line)}
+.team-list strong{display:block;font-size:.9rem;font-weight:600}
+.team-list span{display:block;margin-top:.12rem;font-size:.68rem;color:var(--muted)}
+.board-note{margin:1.25rem 0 0;font-size:.68rem;line-height:1.6;color:var(--muted);max-width:88ch}
+
+.capacity{margin-top:clamp(2.4rem,4.2vw,4rem);padding-top:clamp(1.6rem,3vw,2.5rem);border-top:1px solid var(--line)}
+.capacity__head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.65fr);gap:2rem;align-items:end;margin-bottom:1.5rem}
+.capacity__head h3{font-size:clamp(1.7rem,2.7vw,2.45rem);font-weight:700;letter-spacing:-.04em;margin:.25rem 0 0;line-height:1.1}
+.capacity__head h3 em{font-family:var(--font-serif);font-style:italic;font-weight:700;letter-spacing:-.02em;color:var(--terracotta-ink)}
+.capacity__head>p{font-size:.9rem;line-height:1.65;color:var(--muted);max-width:46ch}
+.capacity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;padding:1px;list-style:none;margin:0;background:var(--line);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.capacity-card{background:#fff;padding:1.25rem 1.35rem 1.35rem}
+.capacity-card__num{display:block;font-size:.58rem;font-weight:700;letter-spacing:.12em;color:var(--terracotta-ink)}
+.capacity-card h4{margin:.25rem 0 .38rem;font-size:1.08rem;font-weight:700;letter-spacing:-.025em}
+.capacity-card p{margin:0;font-size:.81rem;line-height:1.62;color:var(--muted)}
+
+.partnership{background:#fff;border-top:1px solid var(--line)}
+.partnership__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(2.2rem,5vw,5.5rem);align-items:start}
+.partnership__copy .h2{max-width:14ch}
+.partnership__copy .lead{font-size:1.05rem;line-height:1.65;margin-top:1.3rem}
+.partnership__copy > p:not(.eyebrow):not(.lead){font-size:.88rem;line-height:1.68;color:var(--muted);margin-top:.85rem;max-width:56ch}
+.partnership__quote{margin:1.6rem 0 0;padding:.2rem 0 .2rem 1.2rem;border-left:4px solid var(--orange);font-family:var(--font-serif);font-size:clamp(1.35rem,2vw,1.75rem);line-height:1.32;font-weight:700;color:var(--ink)}
+.partnership__quote cite{display:block;margin-top:.7rem;font-family:var(--font-sans);font-size:.62rem;font-weight:500;line-height:1.5;font-style:normal;color:var(--muted);letter-spacing:.01em}
+.partnership__points{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line);align-self:center}
+.partnership__points li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:1rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.partnership__num{font-family:var(--font-serif);font-size:1.6rem;font-weight:700;line-height:1;color:var(--terracotta-ink)}
+.partnership__points h3{margin:0 0 .25rem;font-size:1.03rem;font-weight:700;letter-spacing:-.025em}
+.partnership__points p{margin:0;font-size:.8rem;line-height:1.64;color:var(--muted)}
+
+.context{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.context .section-head{margin-bottom:2rem}
+.context-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.85rem;list-style:none;margin:0;padding:0}
+.context-card{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ctx-accent);border-radius:0 0 20px 20px;padding:1.3rem 1.05rem 1.25rem}
+.context-card strong{display:block;font-family:var(--font-serif);font-size:clamp(2.5rem,3.7vw,3.5rem);font-weight:700;line-height:1;letter-spacing:-.045em;color:var(--ink)}
+.context-card strong small{font-family:var(--font-sans);font-size:.4em;font-weight:700;letter-spacing:-.02em}
+.context-card h3{font-size:1rem;line-height:1.22;margin:.7rem 0 .38rem;font-weight:700;letter-spacing:-.02em}
+.context-card p{font-size:.79rem;line-height:1.62;color:var(--muted);margin:0}
+.context-note{margin:1rem 0 0;font-size:.68rem;line-height:1.6;color:var(--muted);max-width:95ch}
+
+.country-archive{margin-top:1.1rem;border-top:1px solid var(--line)}
+.country-archive summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.9rem 0 .2rem;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;color:var(--ink)}
+.country-archive summary::-webkit-details-marker{display:none}
+.country-archive summary span{font-weight:500;letter-spacing:.02em;text-transform:none;font-size:.66rem;color:var(--muted);flex:1;text-align:right}
+.country-archive summary::after{content:"+";flex:none;width:24px;height:24px;border:1px solid var(--line-strong);border-radius:50%;display:inline-grid;place-items:center;font-size:1rem;color:var(--forest)}
+.country-archive[open] summary::after{content:"–"}
+.country-archive__list{list-style:none;margin:.6rem 0 0;padding:0 0 .2rem;display:grid;gap:.75rem}
+.country-archive__list li{padding:.7rem 0;border-top:1px dashed var(--line);font-size:.76rem;line-height:1.55}
+.country-archive__list strong{display:block;font-size:.82rem;color:var(--ink);font-weight:700;margin-bottom:.2rem}
+.country-archive__list span{display:block;font-size:.74rem;color:var(--muted)}
+
+@media (max-width:1100px){
+  .context-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1000px){
+  .board-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .capacity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .context-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partnership__grid{grid-template-columns:1fr;gap:2rem}
+  .partnership__copy .h2{max-width:18ch}
+}
+@media (max-width:760px){
+  .board-block__intro,.capacity__head{grid-template-columns:1fr;gap:.75rem}
+  .board-grid,.capacity-grid,.context-grid,.team-list{grid-template-columns:1fr}
+  .team-list{gap:0}
+  .team-list li{padding:.6rem 0}
+  .context-card:last-child{grid-column:auto}
+  .partnership__quote{font-size:1.35rem}
+}
+
+@media (max-width:760px){section[id],div[id],article[id]{scroll-margin-top:72px}}

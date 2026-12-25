@@ -1,6 +1,7 @@
 
 import { PROGRAMS, THEMES, COUNTRIES, METHODS, LEGACY, INDICATORS, FAQ } from './site-data.mjs';
 import { icon, img, esc, pageHero } from './layout.mjs';
+import { contextHtml } from './content-supplements.mjs';
 import { methodsGrid, legacyGrid, quickGive, programExplorer } from './home.mjs';
 
 const nf = new Intl.NumberFormat('fr-FR');
@@ -95,6 +96,7 @@ export function programmesPage() {
   const body = `<main id="contenu">
   ${hero}
   ${anchors}
+  ${contextHtml}
   <section class="section programs-detail" aria-label="Présentation détaillée des programmes">
     <div class="container">
       <div class="program-detail-list">${details}</div>

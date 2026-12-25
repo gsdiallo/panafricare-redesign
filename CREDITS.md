@@ -26,14 +26,18 @@ Fichiers complémentaires téléchargés mais **non utilisés** dans le site : a
 
 ## Marque et logo
 
-- Emblème PanAfricare : `assets/original/1731-logo-Panafricare.png` et `1976-logo-horizontal.png`, téléchargés depuis la médiathèque de panafricare.org. L’emblème a été détouré et recoloré (`mark-ink.png`, `mark-green.png`, `mark-cream.png`, `logo-official-light.png`) pour la maquette. Le logotype texte de la navigation est recomposé en Fraunces.
-- Cette réinterprétation n’est pas une charte officielle approuvée. Faire valider le logo recolorié, le mot-symbole et le signe ® auprès de PanAfricare avant publication.
+- **Logo officiel horizontal** : `research/brand/logo-horizontal-official.png`, téléchargé depuis https://panafricare.org/wp-content/uploads/2021/01/logo-horizontal.png (555×221, alpha). Il est recadré à son contenu utile puis décliné en encre `#00473f` (`site/assets/img/logo-official-ink.png`) et en blanc (`site/assets/img/logo-official-white.png`) pour les fonds sombres. Le logotype et le signe ® sont ceux de la source, pas une recomposition typographique.
+- Les anciennes marques de la maquette forêt (emblème recoloré, wordmark en Fraunces) ont été retirées du site. Le logo reste une déclinaison de maquette : faire valider les usages et tailles auprès de PanAfricare avant publication.
 
 ## Typographies
 
-- **Fraunces** (Phaedra Charles & Flavia Zimbardi / Undercase Type pour Google Fonts) — SIL Open Font License 1.1. Texte : `site/assets/fonts/OFL-Fraunces.txt`.
-- **DM Sans** (The DM Sans Project Authors) — SIL Open Font License 1.1. Texte : `site/assets/fonts/OFL-DMSans.txt`.
-- Fichiers WOFF2 auto-hébergés (`font-0.woff2` à `font-7.woff2`), CSS de chargement : `site/assets/fonts/fonts.css`. Aucun appel à Google Fonts au chargement.
+- **Poppins** (Indian Type Foundry — Jonny Pinhorn) — SIL Open Font License 1.1. Texte : `site/assets/fonts/OFL-Poppins.txt`. La police est celle de la source Panafricare.
+- **Georgia** — police système (Microsoft), utilisée en accent éditorial pour les mots en italique ; aucun fichier n’est redistribué.
+- Fichiers Poppins WOFF2 auto-hébergés (`poppins-300/400/500/600/700-latin*.woff2`), CSS de chargement : `site/assets/fonts/fonts.css`. Aucun appel à Google Fonts au chargement. Les anciens fichiers Fraunces et DM Sans ont été retirés.
+
+## Inspiration de navigation
+
+La structure et les interactions du menu à trois niveaux (barre utilitaire, barre blanche sticky, panneaux à colonnes, accordéons et volet mobile) s’inspirent du site de la Fondation Thierno Ahmad Barro : https://gsdiallo.github.io/fondation-thierno-ahmad-barro/index.html. Les fichiers d’étude (HTML, CSS, JS) sont conservés dans `research/ftab/`. Aucun de ses visuels ou de sa charte n’est utilisé ; le code de `charte-nav.mjs`, `nav-charte.css` et `nav-charte.js` a été réécrit avec le préfixe `pcm-` pour PanAfricare.
 
 ## Carte
 
@@ -42,13 +46,13 @@ Fichiers complémentaires téléchargés mais **non utilisés** dans le site : a
 
 ## Contenus
 
-Sources publiques de panafricare.org consultées le 23 décembre 2026 : pages et médias via l’API WordPress et les pages publiques. Copies : `research/pages-list.json`, `research/pages-content.json`, `research/media-list.json`.
+Sources publiques de panafricare.org consultées les 23 et 25 décembre 2026 : pages et médias via l’API WordPress et les pages publiques. Copies : `research/pages-list.json`, `research/pages-content.json`, `research/media-list.json`.
 
-- Récits et chiffres « héritage Africare » (Nigeria CUBS OVC 2009–2014 ; Zimbabwe, prix InterAction 2010 ; Tchad contre l’onchocercose 1992–2003 ; 1970 / 2020 ; 38 pays ; ~2 Md USD ; 7 pays ; 100 % des équipes africaines) : repris des contenus publiés par l’organisation, avec période indiquée. Ce ne sont pas des résultats d’évaluation produits par la maquette.
+- Récits et chiffres « héritage Africare » (Nigeria CUBS OVC 2009–2014 ; Zimbabwe, prix InterAction 2010 (Best Practice Award for Access to Markets, Nutrition and Value Chain Development) ; Tchad contre l’onchocercose 1992–2003 ; 1970 / 2020 ; 38 pays ; ~2 Md USD ; 7 pays ; 100 % des équipes africaines) : repris des contenus publiés par l’organisation, avec période indiquée. Ce ne sont pas des résultats d’évaluation produits par la maquette.
 - Textes réécrits pour la maquette (manifeste, transitions, appels à l’action, microcopie, mise en récit des programmes, FAQ, glossaire, charte éditoriale, presse) : rédaction de maquette, **à faire valider par PanAfricare**.
-- **Ajouts de contenu issus de la source** : développement économique inclusif (page « economic-development » : accès aux intrants et services, inclusion financière, mentorat gradué) ; « effet PanAfricare » et motif du tissage (page « what-we-do ») ; six clés du centre médias (page « media-center ») ; profils de direction et pays (page « leadership ») ; sept portraits pays, faits et dates (pages pays) ; coordonnées (page « contact-us »).
-- Les chiffres de pays détaillés sont ceux publiés par l’organisation : Tchad onchocercose 1992–2003 = 2 673 994 personnes traitées, IEEWEP = +70 % de revenus pour plus de 1 000 femmes en trois ans ; Burkina Faso Rassomdé = 30 ha irrigués et 617 USD de revenu hors-saison par ménage ; Nigeria CUBS OVC 2009–2014 = 54 667 enfants et 12 500 ménages ; Angola polio = 3 650 volontaires formés ; etc. Ils restent à faire valider et à actualiser avant publication.
-- **Direction** : noms et fonctions repris de la page Leadership publique du 23 décembre 2026 (Gorgui Diallo, Boubou Niane, Hubert Badiel, Dr Patrick Adah, Dominic Godana, Dr Peter Wirsiy, James Machikicho). Des monogrammes remplacent les portraits. La mention de la page le dit : fonctions et parcours à confirmer avant publication.
+- **Ajouts de contenu issus de la source** : développement économique inclusif (page « economic-development ») ; « effet Panafricare » et motif du tissage (page « what-we-do ») ; six clés du centre médias (page « media-center ») ; profils de direction, conseil d’administration et équipe du siège ; sept portraits pays avec archives programmatiques 2015–2021 ; **renforcement des capacités en pratique** ; **partenariats avec les entreprises** ; **chiffres de contexte** ; coordonnées (page « contact-us »). L’inventaire comparatif figure dans `research/content-gap-audit-draft.md`.
+- Les chiffres de pays détaillés sont ceux publiés par l’organisation : Tchad onchocercose 1992–2003 = 2 673 994 personnes traitées, IEEWEP = +70 % de revenus en moyenne pour plus de 1 000 femmes du sud du Tchad en trois ans ; Burkina Faso Rassomdé = 30 ha irrigués et 617 USD de revenu hors-saison par ménage ; Nigeria CUBS OVC 2009–2014 = 54 667 enfants et 12 500 ménages ; Angola polio = 3 650 volontaires formés ; etc. Ils restent à faire valider et à actualiser avant publication.
+- **Direction et gouvernance** : noms et fonctions repris des pages Leadership et History publiques du 23 décembre 2026 (Gorgui Diallo, Boubou Niane, Hubert Badiel, Dr Patrick Adah, Dominic Godana, Dr Peter Wirsiy, James Machikicho ; conseil d’administration : Mouhamadou Ndiaye, Chinonso Emehelu, Guy Eiferman, Stephen D. Cashin ; équipe du siège : Yves Clément Diagne, Ouleye Coumba Ba, Fatou K. Beye). Des monogrammes remplacent les portraits. Ces fonctions et parcours datent de la source et restent à confirmer avant publication.
 - La **charte éditoriale** (« Parler de l’Afrique sans raccourcis ») et le **glossaire** sont des propositions rédactionnelles de la maquette, pas des politiques approuvées. La page presse signale l’absence d’actualités datées dans la source et n’en invente pas.
 - La page contact utilise les coordonnées publiques de l’organisation (+221 33 869 74 01 ; contact@panafricare.org ; Villa N°8280, Sicap Sacré Coeur 1, Rue SC155, Dakar) et un lien volontaire vers une recherche OpenStreetMap ; aucun formulaire n’envoie de données.
 - Témoignage affiché sur l’accueil : citation issue des contenus publics de l’organisation, traduite et adaptée.
